@@ -1,0 +1,12 @@
+{
+  "name": "restaurant-api-docker-project",
+  "version": "1.0.0",
+  "description": "Dockerized Restaurant Ordering API with food delivery style dashboard",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

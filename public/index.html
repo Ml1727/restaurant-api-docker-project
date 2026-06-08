@@ -1,0 +1,99 @@
+cat > public/index.html <<'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodHub Restaurant API</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">🍔 FoodHub</div>
+      <div class="badge">Dockerized API</div>
+    </nav>
+
+    <div class="hero-content">
+      <div>
+        <p class="tag">Restaurant Ordering System</p>
+        <h1>Fast Food Delivery API for Modern Restaurants</h1>
+        <p class="subtitle">
+          A Dockerized Node.js + Express API with menu, orders, and customer endpoints.
+        </p>
+        <div class="buttons">
+          <a href="/menu" target="_blank">View Menu API</a>
+          <a href="/health" target="_blank" class="secondary">Check Health</a>
+        </div>
+      </div>
+
+      <div class="food-card">
+        <div class="food-img">🍕</div>
+        <h3>Margherita Pizza</h3>
+        <p>₹299 • ⭐ 4.8</p>
+        <span>Live from /menu endpoint</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats">
+    <div>
+      <h2>50+</h2>
+      <p>Menu Items</p>
+    </div>
+    <div>
+      <h2>1200+</h2>
+      <p>Orders Processed</p>
+    </div>
+    <div>
+      <h2>500+</h2>
+      <p>Customers</p>
+    </div>
+  </section>
+
+  <section class="dashboard">
+    <h2>API Dashboard</h2>
+    <p class="section-subtitle">Business-style API dashboard for portfolio and freelance proof.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🟢 API Status</h3>
+        <p>Restaurant API is online and running successfully.</p>
+      </div>
+
+      <div class="card">
+        <h3>🍽️ Menu Endpoint</h3>
+        <p><a href="/menu" target="_blank"><strong>GET /menu</strong></a></p>
+        <p>Returns food items with price and rating.</p>
+      </div>
+
+      <div class="card">
+        <h3>📦 Orders Endpoint</h3>
+        <p><a href="/orders" target="_blank"><strong>GET /orders</strong></a></p>
+        <p>Returns restaurant customer orders.</p>
+      </div>
+
+      <div class="card">
+        <h3>👥 Customers Endpoint</h3>
+        <p><a href="/customers" target="_blank"><strong>GET /customers</strong></a></p>
+        <p>Returns restaurant customer data.</p>
+      </div>
+
+      <div class="card">
+        <h3>🐳 Docker Status</h3>
+        <p>Application is containerized using Docker.</p>
+      </div>
+
+      <div class="card">
+        <h3>⚙️ Tech Stack</h3>
+        <p>Node.js • Express.js • Docker • Docker Compose</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Betha Venkata Satya Madhu Latha | AWS & DevOps Portfolio Project</p>
+  </footer>
+</body>
+</html>
+EOF
